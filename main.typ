@@ -52,7 +52,7 @@
 #include "lectures/lecture-1.typ"
 #linebreak()
 
-#topic("", "2", "1/26")
+#topic("Joins and Composing Queries", "2", "1/26")
 #include "lectures/lecture-2.typ"
 #linebreak()
 
