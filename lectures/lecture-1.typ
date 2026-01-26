@@ -91,5 +91,38 @@ SQL can be divided into several sublanguages:
 Tables have the following properties:
 - *Primary Key:* A set of attributes that uniquely identifies each tuple in a relation.
 - *Foreign Key:* An attribute in one relation that refers to the primary key of another relation, establishing a link between the two relations.
-\
-#image("../images/join-diagram.png")
+
+== Aggregation
+Consider the following table:
+`
+| product   | Price | Quantity |
+|-----------|-------|----------|
+| Bagel     | 3     | 20       |
+| Bagel     | 1.5   | 20       |
+|-----------|-------|----------|
+| Banana    | 0.5   | 50       |
+| Banana    | 2     | 10       |
+| Banana    | 4     | 10       |
+
+`
+In SQL, aggregation functions are used to perform calculations on multiple rows of data and return a single value. Common aggregation functions include *COUNT, SUM, AVG, MIN,* and *MAX*.
+
+Aggregation are often used in conjunction with the `GROUP BY` clause to group rows that have the same values in specified columns into summary rows.
+`   
+    SELECT product,
+           Max(quantity)
+    FROM Purchase
+    GROUP BY product;
+`
+The query above retrieves the maximum quantity purchased for each product from the `Purchase` table.
+
+In the case where an aggregation function is not used, the SQL engine returns an error if there are non-aggregated columns in the `SELECT` clause that are not included in the `GROUP BY` clause. But, if we are using SQLite, it will return arbitrary values for those non-aggregated columns.
+
+If we want to filter the results of a `GROUP BY` operation, we can use the `HAVING` clause. The `HAVING` clause is used to specify conditions on aggregated data, similar to how the `WHERE` clause is used for filtering individual rows before aggregation.
+`   
+    SELECT product,
+           SUM(quantity) AS total_quantity
+    FROM Purchase
+    GROUP BY product
+    HAVING total_quantity > 100;
+`
