@@ -48,103 +48,103 @@
 #include "contents.typ"
 #pagebreak()
 
-#topic("Introduction", "1", "1/20")
+#topic("Introduction", "1", "1/21")
 #include "lectures/lecture-1.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "2", "")
 #include "lectures/lecture-2.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "3", "")
 #include "lectures/lecture-3.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "4", "")
 #include "lectures/lecture-4.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "5", "")
 #include "lectures/lecture-5.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "6", "")
 #include "lectures/lecture-6.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "7", "")
 #include "lectures/lecture-7.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "8", "")
 #include "lectures/lecture-8.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "9", "")
 #include "lectures/lecture-9.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "10", "")
 #include "lectures/lecture-10.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "11", "")
 #include "lectures/lecture-11.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "12", "")
 #include "lectures/lecture-12.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "13", "")
 #include "lectures/lecture-13.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "14", "")
 #include "lectures/lecture-14.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "15", "")
 #include "lectures/lecture-15.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "16", "")
 #include "lectures/lecture-16.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "17", "")
 #include "lectures/lecture-17.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "18", "")
 #include "lectures/lecture-18.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "19", "")
 #include "lectures/lecture-19.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "20", "")
 #include "lectures/lecture-20.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "21", "")
 #include "lectures/lecture-21.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "22", "")
 #include "lectures/lecture-22.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "23", "")
 #include "lectures/lecture-23.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "24", "")
 #include "lectures/lecture-24.typ"
 #linebreak()
 
-#topic("", "", "")
+#topic("", "25", "")
 #include "lectures/lecture-25.typ"
 #linebreak()
 
