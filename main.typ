@@ -56,7 +56,7 @@
 #include "lectures/lecture-2.typ"
 #linebreak()
 
-#topic("", "3", "1/28")
+#topic("Intro to DBMS Internals", "3", "1/28")
 #include "lectures/lecture-3.typ"
 #linebreak()
 

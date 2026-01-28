@@ -100,4 +100,3 @@ We can also use regular expressions in join conditions, in place of `LIKE`. For 
     FROM Sailors S
     WHERE S.sname ~ ‘B.*’
 `
-
