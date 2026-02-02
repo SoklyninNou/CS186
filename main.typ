@@ -60,7 +60,7 @@
 #include "lectures/lecture-3.typ"
 #linebreak()
 
-#topic("", "4", "")
+#topic("Cost Models and Indexes", "4", "2/1")
 #include "lectures/lecture-4.typ"
 #linebreak()
 
