@@ -68,9 +68,9 @@
 #include "lectures/lecture-5.typ"
 #linebreak()
 
-#topic("", "6", "")
-#include "lectures/lecture-6.typ"
-#linebreak()
+// #topic("", "6", "")
+// #include "lectures/lecture-6.typ"
+// #linebreak()
 
 // #topic("", "7", "")
 // #include "lectures/lecture-7.typ"
