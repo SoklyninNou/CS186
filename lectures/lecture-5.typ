@@ -8,7 +8,7 @@ To implement indexes, we keep separate key lookup pages, laid out sequentially t
 Even though a factor of two is efficient, we can improve this by branching out in higher factors.
 
 == B+ Tree
-A *B+ Tree* is a dynamic tree index that is always balanced and fans out very quickly, meaning that it is generally shorter than other trees. This then allows us to support efficient insertion and deletion. The actually page itself is only on the leaf nodes, none are on the parents.
+A *B+ Tree* is a dynamic tree index that is always balanced and fans out very quickly, meaning that it is generally shorter than other trees. This then allows us to support efficient insertion and deletion. The actually record pointers itself is only on the leaf nodes, none are on the parents.
 
 A B+ Tree consists of interior nodes. An interior node consists of values $K$ and its corresponding left and right pointers. The right pointer $K_(i,r)$ points to a tuple with values greater than or equal to the value $K_i$ while the left pointer $K_(i,l)$ point to a tuple which has values strictly less than the value $K_i$.
 
