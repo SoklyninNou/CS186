@@ -64,7 +64,7 @@
 #include "lectures/lecture-4.typ"
 #linebreak()
 
-#topic("", "5", "")
+#topic("Tree Indexes", "5", "2/04")
 #include "lectures/lecture-5.typ"
 #linebreak()
 
@@ -72,81 +72,81 @@
 #include "lectures/lecture-6.typ"
 #linebreak()
 
-#topic("", "7", "")
-#include "lectures/lecture-7.typ"
-#linebreak()
+// #topic("", "7", "")
+// #include "lectures/lecture-7.typ"
+// #linebreak()
 
-#topic("", "8", "")
-#include "lectures/lecture-8.typ"
-#linebreak()
+// #topic("", "8", "")
+// #include "lectures/lecture-8.typ"
+// #linebreak()
 
-#topic("", "9", "")
-#include "lectures/lecture-9.typ"
-#linebreak()
+// #topic("", "9", "")
+// #include "lectures/lecture-9.typ"
+// #linebreak()
 
-#topic("", "10", "")
-#include "lectures/lecture-10.typ"
-#linebreak()
+// #topic("", "10", "")
+// #include "lectures/lecture-10.typ"
+// #linebreak()
 
-#topic("", "11", "")
-#include "lectures/lecture-11.typ"
-#linebreak()
+// #topic("", "11", "")
+// #include "lectures/lecture-11.typ"
+// #linebreak()
 
-#topic("", "12", "")
-#include "lectures/lecture-12.typ"
-#linebreak()
+// #topic("", "12", "")
+// #include "lectures/lecture-12.typ"
+// #linebreak()
 
-#topic("", "13", "")
-#include "lectures/lecture-13.typ"
-#linebreak()
+// #topic("", "13", "")
+// #include "lectures/lecture-13.typ"
+// #linebreak()
 
-#topic("", "14", "")
-#include "lectures/lecture-14.typ"
-#linebreak()
+// #topic("", "14", "")
+// #include "lectures/lecture-14.typ"
+// #linebreak()
 
-#topic("", "15", "")
-#include "lectures/lecture-15.typ"
-#linebreak()
+// #topic("", "15", "")
+// #include "lectures/lecture-15.typ"
+// #linebreak()
 
-#topic("", "16", "")
-#include "lectures/lecture-16.typ"
-#linebreak()
+// #topic("", "16", "")
+// #include "lectures/lecture-16.typ"
+// #linebreak()
 
-#topic("", "17", "")
-#include "lectures/lecture-17.typ"
-#linebreak()
+// #topic("", "17", "")
+// #include "lectures/lecture-17.typ"
+// #linebreak()
 
-#topic("", "18", "")
-#include "lectures/lecture-18.typ"
-#linebreak()
+// #topic("", "18", "")
+// #include "lectures/lecture-18.typ"
+// #linebreak()
 
-#topic("", "19", "")
-#include "lectures/lecture-19.typ"
-#linebreak()
+// #topic("", "19", "")
+// #include "lectures/lecture-19.typ"
+// #linebreak()
 
-#topic("", "20", "")
-#include "lectures/lecture-20.typ"
-#linebreak()
+// #topic("", "20", "")
+// #include "lectures/lecture-20.typ"
+// #linebreak()
 
-#topic("", "21", "")
-#include "lectures/lecture-21.typ"
-#linebreak()
+// #topic("", "21", "")
+// #include "lectures/lecture-21.typ"
+// #linebreak()
 
-#topic("", "22", "")
-#include "lectures/lecture-22.typ"
-#linebreak()
+// #topic("", "22", "")
+// #include "lectures/lecture-22.typ"
+// #linebreak()
 
-#topic("", "23", "")
-#include "lectures/lecture-23.typ"
-#linebreak()
+// #topic("", "23", "")
+// #include "lectures/lecture-23.typ"
+// #linebreak()
 
-#topic("", "24", "")
-#include "lectures/lecture-24.typ"
-#linebreak()
+// #topic("", "24", "")
+// #include "lectures/lecture-24.typ"
+// #linebreak()
 
-#topic("", "25", "")
-#include "lectures/lecture-25.typ"
-#linebreak()
+// #topic("", "25", "")
+// #include "lectures/lecture-25.typ"
+// #linebreak()
 
 
 
