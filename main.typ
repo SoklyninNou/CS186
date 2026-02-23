@@ -72,9 +72,9 @@
 #include "lectures/lecture-6.typ"
 #linebreak()
 
-// #topic("", "7", "")
-// #include "lectures/lecture-7.typ"
-// #linebreak()
+#topic("Spatial Indexes", "7", "2/11")
+#include "lectures/lecture-7.typ"
+#linebreak()
 
 // #topic("", "8", "")
 // #include "lectures/lecture-8.typ"
