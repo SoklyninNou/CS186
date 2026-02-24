@@ -80,9 +80,9 @@
 #include "lectures/lecture-8.typ"
 #linebreak()
 
-// #topic("", "9", "")
-// #include "lectures/lecture-9.typ"
-// #linebreak()
+#topic("Sorting and Hashing", "9", "2/23")
+#include "lectures/lecture-9.typ"
+#linebreak()
 
 // #topic("", "10", "")
 // #include "lectures/lecture-10.typ"

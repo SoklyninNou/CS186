@@ -57,7 +57,9 @@ We can optimize the LRU policy by using a `Clock` policy, which uses approximati
 #align(center)[
   #image("/assets/image-13.png", width: 30%)
 ]
-
+#align(center)[
+  #image("/assets/image-14.png", width: 60%)
+]
 The problem with the LRU policy is that it does not take into account the access patterns of the pages. For example, if a page is accessed frequently but not recently, it may be evicted by the LRU policy, even though it is still being used, *Sequential Flooding*. This can lead to poor performance, as the page will need to be read from disk again when it is accessed.
 
 == Most Recently Used (MRU)
