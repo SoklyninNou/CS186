@@ -76,9 +76,9 @@
 #include "lectures/lecture-7.typ"
 #linebreak()
 
-// #topic("", "8", "")
-// #include "lectures/lecture-8.typ"
-// #linebreak()
+#topic("Buffer Management", "8", "2/18")
+#include "lectures/lecture-8.typ"
+#linebreak()
 
 // #topic("", "9", "")
 // #include "lectures/lecture-9.typ"
