@@ -51,7 +51,7 @@ This mekes our table of costs:
 == Nearest Neighbor Search
 Since K-dimensional Trees implies a partitioning of the space, we can use it to perform efficient nearest neighbor searches. To do this, we perform Depth-First Search (DFS) on the tree, starting from the root node. We keep track of the closest point we have found so far and the Euclidean distance to that point. Note that if we are at a node that is farther away from the closest point than the distance to the closest point, we can prune that subtree since it cannot contain a closer point. This allows us to efficiently find the nearest neighbor in a K-dimensional Tree. An example of this is shown below:
 #align(center)[
-  #image("/assets/image-11.png", width: 50%)
+  #image("/assets/image-15.png", width: 40%)
 ]
 The current closest point is `F`. When we reach the inner node containing `H`, we can prune the entire subtree containing `H` since it is farther away from `P` than the distance from `P` to `F`. This allows us to efficiently find the nearest neighbor without having to search through the entire tree.
 

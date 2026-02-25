@@ -32,7 +32,7 @@ A naive approach to inserting into a B+ Tree is to find the leaf L and inserting
   #image("../images/b_plus_tree_insert.png", width: 50%)
 ]
 *Example:*
-Assume we want to insert the number 26 into a B+ Tree, we would first tranverse down the tree to the appropiate leaf node. If there is room: we place, sort, and :
+Assume we want to insert the number 26 into a B+ Tree, we would first tranverse down the tree to the appropiate leaf node. If there is room: we place, sort, and:
 #image("/assets/bplus_insert1.png")
 
 In the case where there is no room:
