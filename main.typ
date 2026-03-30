@@ -84,9 +84,9 @@
 #include "lectures/lecture-9.typ"
 #linebreak()
 
-// #topic("", "10", "")
-// #include "lectures/lecture-10.typ"
-// #linebreak()
+#topic("Join Algorithms", "10", "2/25")
+#include "lectures/lecture-10.typ"
+#linebreak()
 
 // #topic("", "11", "")
 // #include "lectures/lecture-11.typ"

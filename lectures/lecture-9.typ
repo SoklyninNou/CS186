@@ -48,7 +48,7 @@ In streaming partitioning, we read the data in a single pass and partition it in
 What if a bucket is too big to fit in memory? We can recursively apply the same hashing process to that bucket until all buckets are small enough to fit in memory.
 
 #align(center)[
-  #image("/assets/image-18.png", width: 70%)
+  #image("/assets/image-18.png", width: 60%)
 ]
 
 == Parallelized Sorting and Hashing
@@ -56,12 +56,12 @@ Both sorting and hashing can be parallelized to improve performance. In parallel
 #grid(columns: 2)[
   #align(center)[
     Hashing
-    #image("/assets/image-17.png", width: 75%)
+    #image("/assets/image-17.png", width: 70%)
   ]
 ][
   #align(center)[
     Sorting\
     $f(x)$
-    #image("/assets/image-19.png", width: 75%)
+    #image("/assets/image-19.png", width: 70%)
   ]
 ]
