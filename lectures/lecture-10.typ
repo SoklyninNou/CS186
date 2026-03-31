@@ -71,11 +71,25 @@ $"Sort"(X)$ is usually $2 dot 2[X]$, since we need to read and write each page o
 Hash joins are often the default join algorithm. It requires an equilty predicate, and the naive assumption that one of the tables can fit in memory. This is because it will build a hash table in memory and probe it to find matches. How the algorithm works:
 1. *Build phase:* We read the smaller table (the build table) and build a hash table in memory based on the join key.
 2. *Probe phase:* We read the larger table (the probe table) and for each record, we use the hash function to find the corresponding bucket in the hash table. We then check for matches based on the join condition.
+This will lead to a cost of $2("num_page"(R) + "num_page"(S))$, assuming that there is little key skew where we would have to recursively hash the data.
 \
 \
 
 == Grace Hash Join
-If none of the tables can fit in memory, we can use a variant called the *Grace Hash Join*, which partitions both tables into smaller chunks that can fit in memory, perform the hash join on each pair of corresponding partitions, and then unions the results.
+If none of the tables can fit in memory, we can use a variant called the *Grace Hash Join*, which partitions both tables into smaller chunks, then perform the hash join on each pair of corresponding partitions.
 #align(center)[
-  #image("/assets/image-20.png", width: 60%)
+  #image("/assets/image-20.png", width: 50%)
 ]
+The algorithm works as follows:
+`
+  For i in [0..(B-1)) // for each partition
+    For page in Ri
+      For tup on page
+        Build tup into memory hashr(tup.joinkey)
+  For page in Si
+    Read page into input buffer
+      For tup on page
+        Probe memory hashr(tup.joinkey) for matches
+        Send all matches to output buffer
+  if buffer full:
+  Flush output buffer to disk`

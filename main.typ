@@ -88,65 +88,70 @@
 #include "lectures/lecture-10.typ"
 #linebreak()
 
-// #topic("", "11", "")
-// #include "lectures/lecture-11.typ"
-// #linebreak()
+#topic("Iterators and Relational Algebra", "11", "3/2")
+#include "lectures/lecture-11.typ"
+#linebreak()
 
-// #topic("", "12", "")
-// #include "lectures/lecture-12.typ"
-// #linebreak()
+#topic("Query Optimization: Plan Space", "12", "3/4")
+#include "lectures/lecture-12.typ"
+#linebreak()
 
-// #topic("", "13", "")
+// #topic("Query Optimization: Costs and Search", "13", "3/9")
 // #include "lectures/lecture-13.typ"
 // #linebreak()
 
-// #topic("", "14", "")
+// #topic("", "14", "3/11")
 // #include "lectures/lecture-14.typ"
 // #linebreak()
 
-// #topic("", "15", "")
+// #topic("", "15", "3/16")
 // #include "lectures/lecture-15.typ"
 // #linebreak()
 
-// #topic("", "16", "")
+// #topic("", "16", "3/38")
 // #include "lectures/lecture-16.typ"
 // #linebreak()
 
-// #topic("", "17", "")
+// #topic("", "17", "3/30")
 // #include "lectures/lecture-17.typ"
 // #linebreak()
 
-// #topic("", "18", "")
+// #topic("", "18", "4/1")
 // #include "lectures/lecture-18.typ"
 // #linebreak()
 
-// #topic("", "19", "")
+// #topic("", "19", "4/6")
 // #include "lectures/lecture-19.typ"
 // #linebreak()
 
-// #topic("", "20", "")
+// #topic("", "20", "4/8")
 // #include "lectures/lecture-20.typ"
 // #linebreak()
 
-// #topic("", "21", "")
+// #topic("", "21", "4/13")
 // #include "lectures/lecture-21.typ"
 // #linebreak()
 
-// #topic("", "22", "")
+// #topic("", "22", "4/15")
 // #include "lectures/lecture-22.typ"
 // #linebreak()
 
-// #topic("", "23", "")
+// #topic("", "23", "4/20")
 // #include "lectures/lecture-23.typ"
 // #linebreak()
 
-// #topic("", "24", "")
+// #topic("", "24", "4/22")
 // #include "lectures/lecture-24.typ"
 // #linebreak()
 
-// #topic("", "25", "")
+// #topic("", "25", "4/27")
 // #include "lectures/lecture-25.typ"
 // #linebreak()
+
+// #topic("", "25", "4/29")
+// #include "lectures/lecture-26.typ"
+// #linebreak()
+
 
 
 
