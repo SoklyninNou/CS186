@@ -44,9 +44,9 @@ Given the query:
 `
     SELECT S.sname
     FROM Reserves R, Sailors S
-    WHERE R.sid=S.sid
-    AND R.bid=100
-    AND S.rating>5
+    WHERE R.sid = S.sid
+    AND R.bid = 100
+    AND S.rating > 5
 `
 This simple query could produce a large plan space:
 #grid(columns: 2)[
@@ -62,4 +62,4 @@ This simple query could produce a large plan space:
 - Projection cascade, plus reordering again (1500)
 - Index nested loops (1010)
 ]
-This is just a small subset of the possible plans, and the actual plan space can be much larger for more complex queries. The optimizer's job is to navigate this plan space efficiently to find the best execution plan for the query.
+This is just a small subset of the possible plans, and the actual plan space can be much larger for more complex queries. The optimizer navigates this plan space efficiently to find the best execution plan.

@@ -96,9 +96,9 @@
 #include "lectures/lecture-12.typ"
 #linebreak()
 
-// #topic("Query Optimization: Costs and Search", "13", "3/9")
-// #include "lectures/lecture-13.typ"
-// #linebreak()
+#topic("Query Optimization: Costs and Search", "13", "3/9")
+#include "lectures/lecture-13.typ"
+#linebreak()
 
 // #topic("", "14", "3/11")
 // #include "lectures/lecture-14.typ"
